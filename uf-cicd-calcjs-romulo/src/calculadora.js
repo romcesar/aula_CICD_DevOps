@@ -28,6 +28,7 @@
     module.exports = {
         add,
         subtract,
+        divide,
         multiply,
         power
     };    
