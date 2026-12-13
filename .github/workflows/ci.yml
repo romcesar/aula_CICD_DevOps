@@ -15,10 +15,10 @@ jobs:
     steps:
       # Passo 1: Fazer checkout do código
       - name: Check out the repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       # Passo 2: Instalar o Node.js
       - name: Set up Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v7
         with:
           node-version: '20'
           cache: npm
@@ -53,7 +53,7 @@ jobs:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
                 # Passo 4: Rodar análise de código com SonarCloud
       - name: SonarCloud Scan
-        uses: SonarSource/sonarqube-scan-action@main
+        uses: SonarSource/sonarqube-scan-action@v8.5.1 # v8.5.1
         with:
           projectBaseDir: uf-cicd-calcjs-romulo
         env:
